@@ -1,0 +1,91 @@
+# Euro Truck Simulator 2 player options for Archipelago.
+# Put this file in Archipelago/Players and run Generate.
+
+name: Player{number}        # Your slot name, max 16 characters. {number} adds a number for duplicates.
+description: ETS2 player options
+game: Euro Truck Simulator 2
+requires:
+  version: 0.6.2
+
+Euro Truck Simulator 2:
+  # Map DLCs you own. Remove the ones you don't have.
+  # Options: Going East!, Scandinavia, Vive la France!, Italia, Beyond the Baltic Sea,
+  #          Road to the Black Sea, Iberia, West Balkans, Greece, Nordic Horizons, Iceland
+  # Names are case-sensitive.
+  map_dlcs:
+    - Going East!
+    - Scandinavia
+    - Vive la France!
+    - Italia
+    - Beyond the Baltic Sea
+    - Road to the Black Sea
+    - Iberia
+    - West Balkans
+    - Greece
+    - Nordic Horizons
+    - Iceland
+    - Krone Trailer Pack        # adds Werlte (Germany)
+    - Feldbinder Trailer Pack   # adds Winsen (Germany)
+
+  # Country you start with: random, austria, belgium, czech_republic, france, germany, italy,
+  # luxembourg, netherlands, poland, slovakia, switzerland, united_kingdom
+  starting_country: netherlands
+
+  # Other base-game countries you also start with (case-sensitive names, e.g. Germany, United Kingdom).
+  extra_starting_countries:
+    - Germany
+
+  # Extra RANDOM base-game permits at the start, on top of the countries above (0-5).
+  extra_starting_permits: 0
+
+  # How many "Country: Delivery N" checks each country has (1-20).
+  deliveries_per_country: 4
+
+  # Add a "Deliver to <City>" check for every city (makes the seed much longer).
+  city_checks: false
+
+  # Percentage of all permits needed before the Final Delivery counts (25-100).
+  permits_for_goal: 75
+
+  # How locked countries are enforced:
+  #   client = new permits work immediately; the client warns you about jobs that don't count
+  #   mod    = the job board only shows unlocked countries, but new permits need an ETS2 restart
+  country_lock: client
+
+  # Which jobs count: any_job (own truck or Quick Jobs) or quick_jobs_only.
+  play_style: any_job
+
+  # When a country is expected of you:
+  #   connected    = permit + a road/ferry route through countries you have permits for
+  #   permits_only = permit is enough, however far away the country is
+  # quick_jobs_only always uses connected.
+  travel_logic: connected
+
+  # Skill Point items in the pool (0-30).
+  skill_points: 6
+
+  # true: your in-game level can't go above the number of Skill Points received (use a new ETS2 profile).
+  # false: honour rule.
+  skill_point_lock: true
+
+  # Vouchers in the pool (0-50 each, honour rule). Always 0 with quick_jobs_only.
+  fuel_vouchers: 10
+  repair_vouchers: 10
+
+  # Money per Cash Bonus (1000-100000). Every check that holds nothing else gives a Cash Bonus.
+  cash_bonus_amount: 10000
+
+  # Traps: allow them at all, which ones, and the percentage of filler that becomes a trap (0-100).
+  traps: true
+  trap_types:
+    - Speed Limit Trap        # max 60 km/h for one whole job
+    - Night Shift Trap        # start a job between 20:00 and 06:00 (never for Quick Jobs)
+    - Weather Warning Trap    # no cruise control for one whole job
+  trap_percentage: 15
+
+  # Money you lose when you break a trap's rule (0-100000, 0 = warnings only). The client checks this itself.
+  trap_fine: 20000
+
+  # Standard Archipelago options also work, e.g.:
+  progression_balancing: 50
+  accessibility: full
