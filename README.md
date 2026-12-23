@@ -10,6 +10,11 @@ Europe is locked, and you drive to get it back.
 - Cash Bonuses, Skill Points, and traps such as a speed limit or a ban on cruise control.
 - All map DLCs up to Nordic Horizons, Greece and Iceland are supported, and none are required.
 
+> **AI disclaimer:** this project was made entirely with AI. The code, installer, documentation and explainer video were
+> created with Claude (Anthropic), and the video uses an AI voice (Kokoro). Xiphodius came up with the project, directed
+> it and tested it in the game. The telemetry plugin is not part of this: it was made by RenCloud. The client edits your
+> ETS2 save, so keep your own backup of anything important, and please report mistakes under Issues.
+
 ## Install
 
 1. Install [Archipelago](https://github.com/ArchipelagoMW/Archipelago/releases) 0.6.2 or newer.
